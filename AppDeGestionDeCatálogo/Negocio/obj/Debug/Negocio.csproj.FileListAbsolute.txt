@@ -1,0 +1,11 @@
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\tp final del curso\AppDeGestionDeCatálogo\Negocio\bin\Debug\Negocio.dll
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\tp final del curso\AppDeGestionDeCatálogo\Negocio\bin\Debug\Negocio.pdb
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\tp final del curso\AppDeGestionDeCatálogo\Negocio\bin\Debug\AccesoDatos.dll
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\tp final del curso\AppDeGestionDeCatálogo\Negocio\bin\Debug\AppDeGestionDeCatalogo.dll
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\tp final del curso\AppDeGestionDeCatálogo\Negocio\bin\Debug\AccesoDatos.pdb
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\tp final del curso\AppDeGestionDeCatálogo\Negocio\bin\Debug\AppDeGestionDeCatalogo.pdb
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\tp final del curso\AppDeGestionDeCatálogo\Negocio\obj\Debug\Negocio.csproj.AssemblyReference.cache
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\tp final del curso\AppDeGestionDeCatálogo\Negocio\obj\Debug\Negocio.csproj.CoreCompileInputs.cache
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\tp final del curso\AppDeGestionDeCatálogo\Negocio\obj\Debug\Negocio.csproj.Up2Date
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\tp final del curso\AppDeGestionDeCatálogo\Negocio\obj\Debug\Negocio.dll
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\tp final del curso\AppDeGestionDeCatálogo\Negocio\obj\Debug\Negocio.pdb

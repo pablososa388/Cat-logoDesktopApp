@@ -1,0 +1,6 @@
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\tp final del curso\AppDeGestionDeCatálogo\AppDeGestionDeCatalogo\bin\Debug\AppDeGestionDeCatalogo.dll
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\tp final del curso\AppDeGestionDeCatálogo\AppDeGestionDeCatalogo\bin\Debug\AppDeGestionDeCatalogo.pdb
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\tp final del curso\AppDeGestionDeCatálogo\AppDeGestionDeCatalogo\obj\Debug\Dominio.csproj.AssemblyReference.cache
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\tp final del curso\AppDeGestionDeCatálogo\AppDeGestionDeCatalogo\obj\Debug\Dominio.csproj.CoreCompileInputs.cache
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\tp final del curso\AppDeGestionDeCatálogo\AppDeGestionDeCatalogo\obj\Debug\AppDeGestionDeCatalogo.dll
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\tp final del curso\AppDeGestionDeCatálogo\AppDeGestionDeCatalogo\obj\Debug\AppDeGestionDeCatalogo.pdb

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../AccesoDatos/Datos.csproj" Id="ff93a0f8-2286-45fa-9d18-b15c84e8d712" />
+  <Project Path="../Negocio/Negocio.csproj" Id="64111996-22d1-44db-a016-fa30e3f55ac2" />
+  <Project Path="../Presentacion/Presentacion.csproj" Id="391f6d49-e745-4915-9080-f19f3bb28d65" />
+  <Project Path="Dominio.csproj" Id="e6dc7240-78ac-495c-a7e3-aca6844a81e1" />
+</Solution>

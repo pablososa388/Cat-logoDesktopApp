@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\AppDeGestionDeCatalogo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{391F6D49-E745-4915-9080-F19F3BB28D65}|..\\Presentacion\\Presentacion.csproj|c:\\users\\pablo\\onedrive\\escritorio\\curso c# lvl2\\tp final del curso\\appdegestiondecat\u00E1logo\\presentacion\\cat\u00E1logo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{391F6D49-E745-4915-9080-F19F3BB28D65}|..\\Presentacion\\Presentacion.csproj|c:\\users\\pablo\\onedrive\\escritorio\\curso c# lvl2\\tp final del curso\\appdegestiondecat\u00E1logo\\presentacion\\cat\u00E1logo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6DC7240-78AC-495C-A7E3-ACA6844A81E1}|Dominio.csproj|c:\\users\\pablo\\onedrive\\escritorio\\curso c# lvl2\\tp final del curso\\appdegestiondecat\u00E1logo\\appdegestiondecatalogo\\articulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6DC7240-78AC-495C-A7E3-ACA6844A81E1}|Dominio.csproj|solutionrelative:articulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF93A0F8-2286-45FA-9D18-B15C84E8D712}|..\\AccesoDatos\\Datos.csproj|c:\\users\\pablo\\onedrive\\escritorio\\curso c# lvl2\\tp final del curso\\appdegestiondecat\u00E1logo\\accesodatos\\articulodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64111996-22D1-44DB-A016-FA30E3F55AC2}|..\\Negocio\\Negocio.csproj|c:\\users\\pablo\\onedrive\\escritorio\\curso c# lvl2\\tp final del curso\\appdegestiondecat\u00E1logo\\negocio\\articulonegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{391F6D49-E745-4915-9080-F19F3BB28D65}|..\\Presentacion\\Presentacion.csproj|c:\\users\\pablo\\onedrive\\escritorio\\curso c# lvl2\\tp final del curso\\appdegestiondecat\u00E1logo\\presentacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{391F6D49-E745-4915-9080-F19F3BB28D65}|..\\Presentacion\\Presentacion.csproj|c:\\users\\pablo\\onedrive\\escritorio\\curso c# lvl2\\tp final del curso\\appdegestiondecat\u00E1logo\\presentacion\\frmdetalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF93A0F8-2286-45FA-9D18-B15C84E8D712}|..\\AccesoDatos\\Datos.csproj|c:\\users\\pablo\\onedrive\\escritorio\\curso c# lvl2\\tp final del curso\\appdegestiondecat\u00E1logo\\accesodatos\\accesodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6DC7240-78AC-495C-A7E3-ACA6844A81E1}|Dominio.csproj|C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\AppDeGestionDeCatalogo\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6DC7240-78AC-495C-A7E3-ACA6844A81E1}|Dominio.csproj|solutionrelative:categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6DC7240-78AC-495C-A7E3-ACA6844A81E1}|Dominio.csproj|C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\AppDeGestionDeCatalogo\\marca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6DC7240-78AC-495C-A7E3-ACA6844A81E1}|Dominio.csproj|solutionrelative:marca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF93A0F8-2286-45FA-9D18-B15C84E8D712}|..\\AccesoDatos\\Datos.csproj|c:\\users\\pablo\\onedrive\\escritorio\\curso c# lvl2\\tp final del curso\\appdegestiondecat\u00E1logo\\accesodatos\\categoriadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF93A0F8-2286-45FA-9D18-B15C84E8D712}|..\\AccesoDatos\\Datos.csproj|c:\\users\\pablo\\onedrive\\escritorio\\curso c# lvl2\\tp final del curso\\appdegestiondecat\u00E1logo\\accesodatos\\marcadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64111996-22D1-44DB-A016-FA30E3F55AC2}|..\\Negocio\\Negocio.csproj|c:\\users\\pablo\\onedrive\\escritorio\\curso c# lvl2\\tp final del curso\\appdegestiondecat\u00E1logo\\negocio\\categorianegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64111996-22D1-44DB-A016-FA30E3F55AC2}|..\\Negocio\\Negocio.csproj|c:\\users\\pablo\\onedrive\\escritorio\\curso c# lvl2\\tp final del curso\\appdegestiondecat\u00E1logo\\negocio\\marcanegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cat\u00E1logo.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\Presentacion\\Cat\u00E1logo.cs",
+              "RelativeDocumentMoniker": "..\\Presentacion\\Cat\u00E1logo.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\Presentacion\\Cat\u00E1logo.cs",
+              "RelativeToolTip": "..\\Presentacion\\Cat\u00E1logo.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAewDsAAAD7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T23:05:16.085Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Articulo.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\AppDeGestionDeCatalogo\\Articulo.cs",
+              "RelativeDocumentMoniker": "Articulo.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\AppDeGestionDeCatalogo\\Articulo.cs",
+              "RelativeToolTip": "Articulo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:00:38.34Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cat\u00E1logo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\Presentacion\\Cat\u00E1logo.cs",
+              "RelativeDocumentMoniker": "..\\Presentacion\\Cat\u00E1logo.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\Presentacion\\Cat\u00E1logo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\Presentacion\\Cat\u00E1logo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T21:50:16.218Z",
+              "EditorCaption": " [Dise\u00F1o]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AccesoDatos.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\AccesoDatos\\AccesoDatos.cs",
+              "RelativeDocumentMoniker": "..\\AccesoDatos\\AccesoDatos.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\AccesoDatos\\AccesoDatos.cs",
+              "RelativeToolTip": "..\\AccesoDatos\\AccesoDatos.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAuwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T21:30:35.643Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ArticuloDatos.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\AccesoDatos\\ArticuloDatos.cs",
+              "RelativeDocumentMoniker": "..\\AccesoDatos\\ArticuloDatos.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\AccesoDatos\\ArticuloDatos.cs",
+              "RelativeToolTip": "..\\AccesoDatos\\ArticuloDatos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T21:36:29.03Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ArticuloNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\Negocio\\ArticuloNegocio.cs",
+              "RelativeDocumentMoniker": "..\\Negocio\\ArticuloNegocio.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\Negocio\\ArticuloNegocio.cs",
+              "RelativeToolTip": "..\\Negocio\\ArticuloNegocio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T21:44:50.368Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\Presentacion\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Presentacion\\Program.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\Presentacion\\Program.cs",
+              "RelativeToolTip": "..\\Presentacion\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T23:03:00.95Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmDetalle.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\Presentacion\\FrmDetalle.cs",
+              "RelativeDocumentMoniker": "..\\Presentacion\\FrmDetalle.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\Presentacion\\FrmDetalle.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\Presentacion\\FrmDetalle.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T23:23:17.76Z",
+              "EditorCaption": " [Dise\u00F1o]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoriaNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\Negocio\\CategoriaNegocio.cs",
+              "RelativeDocumentMoniker": "..\\Negocio\\CategoriaNegocio.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\Negocio\\CategoriaNegocio.cs",
+              "RelativeToolTip": "..\\Negocio\\CategoriaNegocio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T21:45:14.868Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MarcaDatos.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\AccesoDatos\\MarcaDatos.cs",
+              "RelativeDocumentMoniker": "..\\AccesoDatos\\MarcaDatos.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\AccesoDatos\\MarcaDatos.cs",
+              "RelativeToolTip": "..\\AccesoDatos\\MarcaDatos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T21:36:49.322Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Marca.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\AppDeGestionDeCatalogo\\Marca.cs",
+              "RelativeDocumentMoniker": "Marca.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\AppDeGestionDeCatalogo\\Marca.cs",
+              "RelativeToolTip": "Marca.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T21:20:59.635Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CategoriaDatos.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\AccesoDatos\\CategoriaDatos.cs",
+              "RelativeDocumentMoniker": "..\\AccesoDatos\\CategoriaDatos.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\AccesoDatos\\CategoriaDatos.cs",
+              "RelativeToolTip": "..\\AccesoDatos\\CategoriaDatos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T21:36:40.689Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\AppDeGestionDeCatalogo\\Categoria.cs",
+              "RelativeDocumentMoniker": "Categoria.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\AppDeGestionDeCatalogo\\Categoria.cs",
+              "RelativeToolTip": "Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T21:21:17.489Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MarcaNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\Negocio\\MarcaNegocio.cs",
+              "RelativeDocumentMoniker": "..\\Negocio\\MarcaNegocio.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Curso C# lvl2\\tp final del curso\\AppDeGestionDeCat\u00E1logo\\Negocio\\MarcaNegocio.cs",
+              "RelativeToolTip": "..\\Negocio\\MarcaNegocio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T21:45:01.855Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
