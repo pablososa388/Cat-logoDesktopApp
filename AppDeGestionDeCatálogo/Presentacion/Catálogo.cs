@@ -63,13 +63,87 @@ namespace Presentacion
 
         private void dgvArticulos_SelectionChanged(object sender, EventArgs e)
         {
-            if (dgvArticulos.CurrentRow != null)
+            if ( dgvArticulos.CurrentRow != null)
             {
                 Articulo selecc = (Articulo)dgvArticulos.CurrentRow.DataBoundItem;
                 cargarImg(selecc.UrlImagen);
 
             }
 
+        }
+
+        private void dgvArticulos_CellDoubleClick(object sender, DataGridViewCellEventArgs e)
+        {   
+            if (e.RowIndex >= 0 && dgvArticulos.CurrentRow != null)
+               
+            try
+            {
+                Articulo artSelecc = (Articulo)dgvArticulos.CurrentRow.DataBoundItem;
+                FrmDetalle detalle = new FrmDetalle(artSelecc);
+                detalle.ShowDialog();
+                cargar();
+
+            }
+            catch (Exception ex)
+            {
+
+                MessageBox.Show(ex.ToString());
+            }
+        }
+
+        private void BtnDetalle_Click(object sender, EventArgs e)
+        {
+            Articulo seleccionado = (Articulo)dgvArticulos.CurrentRow.DataBoundItem;
+            FrmDetalle detalle = new FrmDetalle(seleccionado);
+            detalle.ShowDialog();
+            cargar();
+
+        }
+
+        private void txtFiltroRapido_TextChanged(object sender, EventArgs e)
+        {
+            List<Articulo> listaFiltrada = new List<Articulo>();
+            string filtrado = txtFiltroRapido.ForeColor == Color.Gray ? "" : txtFiltroRapido.Text;
+
+            if (filtrado.Length>=2)
+            {
+                listaFiltrada = listaArticulos.FindAll(x => x.Nombre.ToUpper().Contains(filtrado.ToUpper()) || x.Marca.Descripcion.ToUpper().Contains(filtrado.ToUpper()) || x.Categoria.Descripcion.ToUpper().Contains(filtrado.ToUpper()));
+            }
+            else
+            {
+                listaFiltrada = listaArticulos;
+            }
+            dgvArticulos.DataSource = null;
+            dgvArticulos.DataSource = listaFiltrada;
+            ocultarColumnas();
+            
+        }
+
+        private void txtFiltroRapido_Enter(object sender, EventArgs e)
+        {
+            if (txtFiltroRapido.Text == "Buscar")
+            {
+                txtFiltroRapido.Text = "";
+                txtFiltroRapido.ForeColor = Color.Black;
+            }
+        }
+
+        private void txtFiltroRapido_Leave(object sender, EventArgs e)
+        {
+            
+            if (string.IsNullOrWhiteSpace(txtFiltroRapido.Text))
+            {
+                txtFiltroRapido.ForeColor = Color.Gray;
+                txtFiltroRapido.Text = "Buscar";
+            }
+
+        }
+
+        private void btnAgregarGral_Click(object sender, EventArgs e)
+        {
+            AltaArtículo alta = new AltaArtículo();
+            alta.ShowDialog();
+            cargar();
         }
     }   
 }

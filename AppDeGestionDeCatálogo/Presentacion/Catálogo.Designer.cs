@@ -30,8 +30,9 @@
         {
             this.dgvArticulos = new System.Windows.Forms.DataGridView();
             this.BtnDetalle = new System.Windows.Forms.Button();
-            this.btnBuscarGral = new System.Windows.Forms.Button();
+            this.btnAgregarGral = new System.Windows.Forms.Button();
             this.pboxArticGral = new System.Windows.Forms.PictureBox();
+            this.txtFiltroRapido = new System.Windows.Forms.TextBox();
             ((System.ComponentModel.ISupportInitialize)(this.dgvArticulos)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pboxArticGral)).BeginInit();
             this.SuspendLayout();
@@ -44,25 +45,28 @@
             this.dgvArticulos.Name = "dgvArticulos";
             this.dgvArticulos.Size = new System.Drawing.Size(419, 157);
             this.dgvArticulos.TabIndex = 0;
+            this.dgvArticulos.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvArticulos_CellDoubleClick);
             this.dgvArticulos.SelectionChanged += new System.EventHandler(this.dgvArticulos_SelectionChanged);
             // 
             // BtnDetalle
             // 
-            this.BtnDetalle.Location = new System.Drawing.Point(133, 194);
+            this.BtnDetalle.Location = new System.Drawing.Point(449, 194);
             this.BtnDetalle.Name = "BtnDetalle";
             this.BtnDetalle.Size = new System.Drawing.Size(75, 23);
             this.BtnDetalle.TabIndex = 2;
             this.BtnDetalle.Text = "Ver detalle";
             this.BtnDetalle.UseVisualStyleBackColor = true;
+            this.BtnDetalle.Click += new System.EventHandler(this.BtnDetalle_Click);
             // 
-            // btnBuscarGral
+            // btnAgregarGral
             // 
-            this.btnBuscarGral.Location = new System.Drawing.Point(24, 194);
-            this.btnBuscarGral.Name = "btnBuscarGral";
-            this.btnBuscarGral.Size = new System.Drawing.Size(75, 23);
-            this.btnBuscarGral.TabIndex = 3;
-            this.btnBuscarGral.Text = "Buscar";
-            this.btnBuscarGral.UseVisualStyleBackColor = true;
+            this.btnAgregarGral.Location = new System.Drawing.Point(169, 194);
+            this.btnAgregarGral.Name = "btnAgregarGral";
+            this.btnAgregarGral.Size = new System.Drawing.Size(75, 23);
+            this.btnAgregarGral.TabIndex = 3;
+            this.btnAgregarGral.Text = "Agregar";
+            this.btnAgregarGral.UseVisualStyleBackColor = true;
+            this.btnAgregarGral.Click += new System.EventHandler(this.btnAgregarGral_Click);
             // 
             // pboxArticGral
             // 
@@ -73,13 +77,26 @@
             this.pboxArticGral.TabIndex = 4;
             this.pboxArticGral.TabStop = false;
             // 
+            // txtFiltroRapido
+            // 
+            this.txtFiltroRapido.ForeColor = System.Drawing.SystemColors.WindowFrame;
+            this.txtFiltroRapido.Location = new System.Drawing.Point(12, 197);
+            this.txtFiltroRapido.Name = "txtFiltroRapido";
+            this.txtFiltroRapido.Size = new System.Drawing.Size(100, 20);
+            this.txtFiltroRapido.TabIndex = 5;
+            this.txtFiltroRapido.Text = "Buscar";
+            this.txtFiltroRapido.TextChanged += new System.EventHandler(this.txtFiltroRapido_TextChanged);
+            this.txtFiltroRapido.Enter += new System.EventHandler(this.txtFiltroRapido_Enter);
+            this.txtFiltroRapido.Leave += new System.EventHandler(this.txtFiltroRapido_Leave);
+            // 
             // Catálogo
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.txtFiltroRapido);
             this.Controls.Add(this.pboxArticGral);
-            this.Controls.Add(this.btnBuscarGral);
+            this.Controls.Add(this.btnAgregarGral);
             this.Controls.Add(this.BtnDetalle);
             this.Controls.Add(this.dgvArticulos);
             this.Name = "Catálogo";
@@ -88,6 +105,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.dgvArticulos)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pboxArticGral)).EndInit();
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
@@ -95,8 +113,9 @@
 
         private System.Windows.Forms.DataGridView dgvArticulos;
         private System.Windows.Forms.Button BtnDetalle;
-        private System.Windows.Forms.Button btnBuscarGral;
+        private System.Windows.Forms.Button btnAgregarGral;
         private System.Windows.Forms.PictureBox pboxArticGral;
+        private System.Windows.Forms.TextBox txtFiltroRapido;
     }
 }
 

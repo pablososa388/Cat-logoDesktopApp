@@ -64,8 +64,12 @@
     <Compile Include="FrmDetalle.Designer.cs">
       <DependentUpon>FrmDetalle.cs</DependentUpon>
     </Compile>
+    <Compile Include="Validaciones\IValidacion.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Validaciones\ValidacionComboBox.cs" />
+    <Compile Include="Validaciones\ValidacionPrecio.cs" />
+    <Compile Include="Validaciones\ValidacionTexto.cs" />
     <EmbeddedResource Include="AltaArtículo.resx">
       <DependentUpon>AltaArtículo.cs</DependentUpon>
     </EmbeddedResource>

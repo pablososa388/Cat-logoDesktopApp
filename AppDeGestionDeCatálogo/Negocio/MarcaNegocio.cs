@@ -9,5 +9,12 @@ namespace Negocio
 {
     public class MarcaNegocio
     {
+        public List<Marca> listarrr()
+        {
+
+            MarcaDatos datos = new MarcaDatos();
+
+            return datos.listar(); 
+        }
     }
 }

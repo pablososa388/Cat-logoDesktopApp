@@ -9,5 +9,12 @@ namespace Negocio
 {
     public class CategoriaNegocio
     {
+        public List<Categoria> listarrr()
+        {
+            CategoriaDatos datos = new CategoriaDatos();
+            return datos.listar();
+        }
+
+
     }
 }

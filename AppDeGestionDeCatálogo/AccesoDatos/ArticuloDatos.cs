@@ -83,5 +83,60 @@ namespace Datos
                 datos.cerrarConexion();
             }
         }
+        public void agregarArticulo(Articulo nuevoArt)
+        {
+            AccesoDatos datos = new AccesoDatos();
+            try
+            {
+                datos.setearConsulta("insert into ARTICULOS(Codigo, Nombre, Descripcion,IdMarca, IdCategoria, ImagenUrl, Precio)values(@Codigo, @Nombre, @Descripcion, @IdMarca, @IdCategoria,@ImagenUrl, @Precio)");
+                datos.setearParametro("@Codigo", nuevoArt.Codigo);
+                datos.setearParametro("@Nombre", nuevoArt.Nombre);
+                datos.setearParametro("@Descripcion", nuevoArt.Descripcion);
+                datos.setearParametro("@IdMarca", nuevoArt.Marca.Id);
+                datos.setearParametro("@IdCategoria", nuevoArt.Categoria.Id);
+             
+                datos.setearParametro("@ImagenUrl", (object)nuevoArt.UrlImagen ?? DBNull.Value);
+                datos.setearParametro("@Precio", nuevoArt.Precio);
+                datos.ejecutarAccion();
+            }
+            catch (Exception)
+            {
+
+                throw;
+            }
+            finally
+            {
+                datos.cerrarConexion();
+            }
+        }
+        public bool existeCodigo(string aChequear)
+        {
+            AccesoDatos datos = new AccesoDatos();
+
+            try
+            {
+                datos.setearConsulta("select Codigo from ARTICULOS where Codigo=@Codigo");
+                datos.setearParametro("@Codigo", aChequear);
+                datos.ejecutarLectura();
+
+
+                if (datos.Lector.Read())
+                {
+                    return true;
+
+                }
+                return false;
+
+            }
+            catch (Exception)
+            {
+
+                throw;
+            }
+            finally
+            {
+                datos.cerrarConexion();
+            }
+        }
     }
 }
