@@ -12,7 +12,7 @@ namespace Dominio
         [DisplayName("Código")]
         public string Codigo { get; set; }
         public decimal Precio { get; set; }
-
+        [DisplayName("Modelo")]
         public string Nombre { get; set; }
         [DisplayName("Descripción")]
         public string Descripcion { get; set; }

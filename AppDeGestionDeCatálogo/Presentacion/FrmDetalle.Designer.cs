@@ -43,6 +43,9 @@
             this.txtCodigo = new System.Windows.Forms.TextBox();
             this.btnEliminarDetalle = new System.Windows.Forms.Button();
             this.btnModificarDetalle = new System.Windows.Forms.Button();
+            this.lblTituloImagen = new System.Windows.Forms.Label();
+            this.txtTituloDetalle = new System.Windows.Forms.TextBox();
+            this.btnImagenModificar = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.pboxDetalle)).BeginInit();
             this.SuspendLayout();
             // 
@@ -87,6 +90,7 @@
             this.pboxDetalle.Location = new System.Drawing.Point(31, 32);
             this.pboxDetalle.Name = "pboxDetalle";
             this.pboxDetalle.Size = new System.Drawing.Size(230, 294);
+            this.pboxDetalle.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pboxDetalle.TabIndex = 4;
             this.pboxDetalle.TabStop = false;
             // 
@@ -174,11 +178,41 @@
             this.btnModificarDetalle.Text = "Modificar";
             this.btnModificarDetalle.UseVisualStyleBackColor = true;
             // 
+            // lblTituloImagen
+            // 
+            this.lblTituloImagen.AutoSize = true;
+            this.lblTituloImagen.Location = new System.Drawing.Point(314, 294);
+            this.lblTituloImagen.Name = "lblTituloImagen";
+            this.lblTituloImagen.Size = new System.Drawing.Size(42, 13);
+            this.lblTituloImagen.TabIndex = 15;
+            this.lblTituloImagen.Text = "Imagen";
+            // 
+            // txtTituloDetalle
+            // 
+            this.txtTituloDetalle.BackColor = System.Drawing.SystemColors.Control;
+            this.txtTituloDetalle.Location = new System.Drawing.Point(379, 291);
+            this.txtTituloDetalle.Name = "txtTituloDetalle";
+            this.txtTituloDetalle.Size = new System.Drawing.Size(161, 20);
+            this.txtTituloDetalle.TabIndex = 16;
+            // 
+            // btnImagenModificar
+            // 
+            this.btnImagenModificar.Location = new System.Drawing.Point(546, 291);
+            this.btnImagenModificar.Name = "btnImagenModificar";
+            this.btnImagenModificar.Size = new System.Drawing.Size(32, 20);
+            this.btnImagenModificar.TabIndex = 17;
+            this.btnImagenModificar.Text = "+";
+            this.btnImagenModificar.UseVisualStyleBackColor = true;
+            this.btnImagenModificar.Click += new System.EventHandler(this.btnImagenModificar_Click);
+            // 
             // FrmDetalle
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.btnImagenModificar);
+            this.Controls.Add(this.txtTituloDetalle);
+            this.Controls.Add(this.lblTituloImagen);
             this.Controls.Add(this.btnModificarDetalle);
             this.Controls.Add(this.btnEliminarDetalle);
             this.Controls.Add(this.txtCodigo);
@@ -220,5 +254,8 @@
         private System.Windows.Forms.TextBox txtCodigo;
         private System.Windows.Forms.Button btnEliminarDetalle;
         private System.Windows.Forms.Button btnModificarDetalle;
+        private System.Windows.Forms.Label lblTituloImagen;
+        private System.Windows.Forms.TextBox txtTituloDetalle;
+        private System.Windows.Forms.Button btnImagenModificar;
     }
 }

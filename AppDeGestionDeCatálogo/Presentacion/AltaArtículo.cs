@@ -10,7 +10,8 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using Presentacion.Validaciones;
-
+using System.Configuration;
+using System.IO;
 namespace Presentacion
 {
     public partial class AltaArtículo : Form
@@ -67,6 +68,9 @@ namespace Presentacion
 
         private void btnAddArticulo_Click(object sender, EventArgs e)
         {
+            
+            Articulo articulo = new Articulo();
+            ArticuloNegocio negocio = new ArticuloNegocio(); 
             bool chequeo = true;
 
             foreach (IValidacion v in validaciones)
@@ -77,14 +81,47 @@ namespace Presentacion
             }
             if (!chequeo)
                 return;
+            try
+            {
 
+                string origin = txtImagenAdd.Text;
+                string rutaFinal = origin;
+                if (!(string.IsNullOrWhiteSpace(origin)) && (!origin.ToLower().StartsWith("http"))) // puede usarse tambien esto en vez de toupper , StringComparison.OrdinalIgnoreCase
+                {
+                    string carpeta= Environment.ExpandEnvironmentVariables(ConfigurationManager.AppSettings["CarpetaImagenes"]);
+                    Directory.CreateDirectory(carpeta);
 
+                    string destiny= Path.Combine(carpeta, Path.GetFileName(origin));
+                    if (origin != destiny)
+                        File.Copy(origin, destiny, true);
+                        rutaFinal = destiny; 
+                }
+
+                articulo.UrlImagen = rutaFinal;
+                articulo.Id = articulo.Id;
+                articulo.Codigo = txtCodigoAdd.Text;
+                articulo.Nombre = txtModeloAdd.Text;
+                articulo.Descripcion = txtDescripcionAdd.Text;
+                articulo.Precio = decimal.Parse(txtPrecioAdd.Text);
+                articulo.Marca = (Marca)cboxMarcaAdd.SelectedItem;
+                articulo.Categoria = (Categoria)cboxCategoriaAdd.SelectedItem;
+                negocio.agregarArticulo(articulo);
+
+            }
+            catch (Exception ex)
+            {
+
+                MessageBox.Show(ex.Message);
+            }
+
+            Close();
         }
+
 
         private void btnAddImagen_Click(object sender, EventArgs e)
         {
             archivo = new OpenFileDialog();
-            archivo.Filter="Imágenes jpg|*.jpg|; png|*.png";
+            archivo.Filter= "JPG|*.jpg|PNG|*.png|GIF|*.gif";
             if (archivo.ShowDialog() == DialogResult.OK)
             {
                 txtImagenAdd.Text = archivo.FileName;

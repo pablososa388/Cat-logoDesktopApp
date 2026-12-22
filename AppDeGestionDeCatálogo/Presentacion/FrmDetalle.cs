@@ -56,5 +56,10 @@ namespace Presentacion
 
 
         }
+
+        private void btnImagenModificar_Click(object sender, EventArgs e)
+        {
+           //hacer helper de cargarImg, de btnModificar y ver algun otro q se repita.
+        }
     }
 }

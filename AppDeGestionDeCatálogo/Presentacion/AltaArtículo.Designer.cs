@@ -190,6 +190,7 @@
             this.pboxAdd.Location = new System.Drawing.Point(351, 12);
             this.pboxAdd.Name = "pboxAdd";
             this.pboxAdd.Size = new System.Drawing.Size(170, 237);
+            this.pboxAdd.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pboxAdd.TabIndex = 16;
             this.pboxAdd.TabStop = false;
             // 

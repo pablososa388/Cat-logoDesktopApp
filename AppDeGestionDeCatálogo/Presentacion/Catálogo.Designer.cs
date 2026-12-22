@@ -80,7 +80,7 @@
             // txtFiltroRapido
             // 
             this.txtFiltroRapido.ForeColor = System.Drawing.SystemColors.WindowFrame;
-            this.txtFiltroRapido.Location = new System.Drawing.Point(12, 197);
+            this.txtFiltroRapido.Location = new System.Drawing.Point(24, 197);
             this.txtFiltroRapido.Name = "txtFiltroRapido";
             this.txtFiltroRapido.Size = new System.Drawing.Size(100, 20);
             this.txtFiltroRapido.TabIndex = 5;

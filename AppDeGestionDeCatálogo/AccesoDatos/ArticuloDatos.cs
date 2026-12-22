@@ -27,6 +27,7 @@ namespace Datos
                     aux.Marca.Descripcion = (string)datos.Lector["Marca"];
                     aux.Categoria.Descripcion = (string)datos.Lector["Categoría"];
                     aux.Nombre = (string)datos.Lector["Modelo"];
+                    aux.UrlImagen = (string)datos.Lector["Imagen"];
                     lista.Add(aux);
 
                 }
@@ -136,6 +137,29 @@ namespace Datos
             finally
             {
                 datos.cerrarConexion();
+            }
+        }
+
+        public void mofificarArticulo(Articulo a)
+        {
+            AccesoDatos datos = new AccesoDatos();
+            try
+            {
+                datos.setearConsulta("update ARTICULOS set Codigo=@Codigo, Nombre=@Nombre, Descripcion=@Descripcion, IdMarca=@IdMarca, IdCategoria=@IdCategoria, ImagenUrl=@ImagenUrl, Precio=@Precio where Id=@Id");
+                datos.setearParametro("@Codigo", a.Codigo);
+                datos.setearParametro("@Nombre", a.Nombre);
+                datos.setearParametro("@Descripcion", a.Descripcion);
+                datos.setearParametro("@IdMarca", a.Marca.Id);
+                datos.setearParametro("@IdCategoria", a.Categoria.Id);
+                datos.setearParametro("@ImagenUrl", a.UrlImagen);
+                datos.setearParametro("@Precio", a.Precio);
+                datos.setearParametro("@Id", a.Id);
+                datos.ejecutarAccion();
+            }
+            catch (Exception)
+            {
+
+                throw;
             }
         }
     }
